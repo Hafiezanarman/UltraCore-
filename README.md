@@ -3,7 +3,7 @@
 **Advanced Android performance and optimization engine** with hardware detection, a battery-aware smart daemon, adaptive profiles and a premium AMOLED Liquid Glass WebUI.
 
 - **Module ID:** `ultracore`
-- **Version:** 1.0.0
+- **Version:** 1.0.1
 - **Author:** CJ7xGAMING
 - **Architecture:** ARM64 (`aarch64`)
 - **Android:** 12–17 (SDK 31+)
@@ -81,7 +81,7 @@ It does not flash kernels, modify the system partition, or claim FPS gains it ha
 
 ## Installation
 
-1. Download `UltraCore-v1.0.0.zip`.
+1. Download `UltraCore-v1.0.1.zip`.
 2. Open Magisk / KernelSU / KernelSU-Next.
 3. Go to **Modules → Install from storage** and select the ZIP.
 4. Reboot.
@@ -110,9 +110,9 @@ The GitHub repository must contain `update.json` on `main`, and `zipUrl` must po
 
 ```json
 {
-  "version": "1.0.0",
-  "versionCode": 1,
-  "zipUrl": "https://github.com/Hafiezanarman/UltraCore-/releases/download/v1.0.0/UltraCore-v1.0.0.zip",
+  "version": "1.0.1",
+  "versionCode": 2,
+  "zipUrl": "https://github.com/Hafiezanarman/UltraCore-/releases/download/v1.0.1/UltraCore-v1.0.1.zip",
   "changelog": "https://raw.githubusercontent.com/Hafiezanarman/UltraCore-/main/CHANGELOG.md"
 }
 ```
@@ -388,7 +388,7 @@ sh /data/adb/modules/ultracore/common/ucli.sh diag
 
 ```sh
 cd UltraCore
-zip -r ../UltraCore-v1.0.0.zip . -x '.git/*' '*.DS_Store'
+zip -r ../UltraCore-v1.0.1.zip . -x '.git/*' '*.DS_Store'
 ```
 
 The ZIP root must contain `module.prop`; do not wrap the module in an extra folder.
